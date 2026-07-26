@@ -96,6 +96,23 @@
   .stat b{font-size:40px;font-weight:600;letter-spacing:-.02em;display:block}
   .stat span{font-size:14px;color:var(--tx-2)}
 
+  /* pricing */
+  .pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:760px;margin:0 auto;padding-bottom:20px}
+  .plan{background:var(--white);border:1px solid var(--line-2);border-radius:22px;padding:36px 32px;display:flex;flex-direction:column;position:relative}
+  .plan.pro{border:2px solid var(--blue)}
+  .plan .badge{position:absolute;top:22px;right:26px;font-size:12px;font-weight:600;color:var(--blue);background:#eaf2ff;padding:4px 11px;border-radius:980px}
+  .plan .pname{font-size:14px;font-weight:600;color:var(--tx-2);letter-spacing:.03em;text-transform:uppercase}
+  .plan .price{margin:16px 0 3px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .plan .price .cur{font-size:20px;font-weight:600}
+  .plan .price b{font-size:46px;font-weight:600;letter-spacing:-.02em;line-height:1}
+  .plan .price .per{font-size:15px;color:var(--tx-3)}
+  .plan .bill{font-size:13px;color:var(--tx-3)}
+  .plan ul{list-style:none;margin:22px 0 26px;padding:0;display:flex;flex-direction:column;gap:11px}
+  .plan li{font-size:15px;color:var(--tx);display:flex;gap:10px;align-items:flex-start}
+  .plan li::before{content:"✓";color:var(--ok);font-weight:700}
+  .plan .cta{margin-top:auto;justify-content:center}
+  .plan.pro .cta{background:var(--blue)}
+
   .close{text-align:center;padding:110px 0}
   .close h2{font-size:clamp(32px,5vw,54px);font-weight:600;letter-spacing:-.025em}
   .close p{color:var(--tx-2);font-size:20px;margin:14px 0 28px}
@@ -107,7 +124,7 @@
   @media(max-width:800px){
     .shot .inner{grid-template-columns:1fr}
     .shot .side{border-right:0;border-bottom:1px solid var(--line-2)}
-    .how,.cards{grid-template-columns:1fr}
+    .how,.cards,.pricing{grid-template-columns:1fr}
     .card.wide{flex-direction:column;align-items:flex-start;text-align:left}
     .nav-in .links{display:none}
   }
@@ -121,6 +138,7 @@
     <div class="links">
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
       <a href="https://agendatna.com/agendatna/30min">Live demo</a>
     </div>
     <div class="right">
@@ -198,6 +216,40 @@
           <div class="stat"><b>99.98%</b><span>uptime</span></div>
           <div class="stat"><b>24/7</b><span>bookings taken</span></div>
         </div>
+      </div>
+    </div>
+
+    <!-- pricing -->
+    <div id="pricing" class="band" style="padding-bottom:26px">
+      <h2>Simple, per-seat pricing.</h2>
+      <p class="lede">Pay monthly for each team member. No setup fees — cancel anytime.</p>
+    </div>
+    <div class="pricing">
+      <div class="plan">
+        <div class="pname">Standard</div>
+        <div class="price"><span class="cur">EGP</span><b>500</b><span class="per">/ user / month</span></div>
+        <div class="bill">Billed monthly</div>
+        <ul>
+          <li>Unlimited booking pages</li>
+          <li>Real-time calendar sync</li>
+          <li>Email &amp; SMS reminders</li>
+          <li>Embeddable booker</li>
+        </ul>
+        <a class="pill lg cta" href="https://agendatna.com/signup">Get started</a>
+      </div>
+      <div class="plan pro">
+        <div class="badge">Most popular</div>
+        <div class="pname">Pro</div>
+        <div class="price"><span class="cur">EGP</span><b>750</b><span class="per">/ user / month</span></div>
+        <div class="bill">Billed monthly</div>
+        <ul>
+          <li>Everything in Standard</li>
+          <li>WhatsApp reminders</li>
+          <li>Webhooks &amp; API access</li>
+          <li>Team scheduling &amp; round-robin</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="pill lg cta" href="https://agendatna.com/signup">Get started</a>
       </div>
     </div>
 
